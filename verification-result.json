@@ -1,0 +1,51 @@
+{
+  "day": 4,
+  "testedAt": "2026-11-23T17:24:55.066Z",
+  "http": {
+    "createdId": 1044,
+    "statuses": [
+      200,
+      201,
+      400,
+      401,
+      403,
+      404,
+      409,
+      422
+    ],
+    "roles": 4
+  },
+  "browser": {
+    "screenshots": [
+      ".verification/day4/screens/4.02-expired-login-1280.png",
+      ".verification/day4/screens/4.01-register-1280.png",
+      ".verification/day4/screens/4.01-register-768.png",
+      ".verification/day4/screens/4.01-register-360.png",
+      ".verification/day4/screens/4.03-client-requests-1280.png",
+      ".verification/day4/screens/4.04-client-create-1280.png",
+      ".verification/day4/screens/4.06-operator-assign-1280.png",
+      ".verification/day4/screens/4.05-agent-requests-1280.png",
+      ".verification/day4/screens/4.10-waiting-validation-1280.png",
+      ".verification/day4/screens/4.09-resolution-validation-1280.png",
+      ".verification/day4/screens/4.08-resolution-1280.png",
+      ".verification/day4/screens/4.12-forbidden-1280.png",
+      ".verification/day4/screens/4.11-close-validation-1280.png",
+      ".verification/day4/screens/4.07-inactive-assignee-1280.png",
+      ".verification/day4/screens/responsive-requests-360.png",
+      ".verification/day4/screens/responsive-detail-360.png",
+      ".verification/day4/screens/responsive-create-360.png",
+      ".verification/day4/screens/responsive-profile-360.png",
+      ".verification/day4/screens/responsive-requests-768.png",
+      ".verification/day4/screens/responsive-detail-768.png",
+      ".verification/day4/screens/responsive-create-768.png",
+      ".verification/day4/screens/responsive-profile-768.png",
+      ".verification/day4/screens/responsive-requests-1280.png",
+      ".verification/day4/screens/responsive-detail-1280.png",
+      ".verification/day4/screens/responsive-create-1280.png",
+      ".verification/day4/screens/responsive-profile-1280.png"
+    ],
+    "errors": [],
+    "createdId": 1044
+  },
+  "persistedAfterRestart": true
+}
